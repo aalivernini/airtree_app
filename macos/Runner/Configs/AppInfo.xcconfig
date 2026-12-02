@@ -8,7 +8,7 @@
 PRODUCT_NAME = app3
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.example.app3
+PRODUCT_BUNDLE_IDENTIFIER = it.gov.crea.airtree
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2023 com.example. All rights reserved.
