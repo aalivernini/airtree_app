@@ -15,7 +15,9 @@ const int kOsmMaxNativeZoom = 19;
 /// answers with a rendered "403 Access blocked" image and HTTP status 200, so
 /// the failure is invisible to the application. The tile usage policy requires
 /// a distinct, stable User-Agent that names the application and optionally a
-/// contact URL or email.
+/// contact URL or email. The identifier component must match the platform
+/// application identifier, and the version component must match the `version:`
+/// field of `pubspec.yaml`.
 const String osmUserAgent =
-    'Airtree/1.0.7 (it.alivernini.airtree; '
+    'Airtree/1.0.8 (it.gov.crea.airtree; '
     'https://github.com/aalivernini/airtree_app)';

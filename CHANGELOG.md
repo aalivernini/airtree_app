@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+The application identifier changes from `it.alivernini.airtree` to `it.gov.crea.airtree` on Android, iOS and macOS, so the app is published under the CREA domain. The OpenStreetMap tile requests carry the same identifier.
+
+- The Android application id and namespace, the Kotlin activity package and the iOS and macOS bundle identifiers now use `it.gov.crea.airtree`; the iOS and macOS test bundles use `it.gov.crea.airtree.RunnerTests`.
+- The OpenStreetMap tile requests identify the application with `it.gov.crea.airtree` and with the current application version.
+- Because the Android application id changes, the app is installed as a new application: an existing installation is not updated in place and the data it collected does not carry over.
+
 ## [v1.0.8] - 2026-11-16
 
 This release restores a usable satellite background for the field survey: the app now requests Esri World Imagery with the ArcGIS Location Platform key configured in the environment, falls back automatically to the archived Wayback layer when that key cannot be served, sends a policy compliant request identity to OpenStreetMap, and always credits the imagery actually in use on the map.
