@@ -62,3 +62,27 @@ licenses_3d_party.txt
 
 # Generated FlutterGen asset manifest (see AGENTS.md)
 lib/gen/fonts.gen.dart
+
+# Binaries
+*.o
+*.obj
+*.so
+*.exe
+
+# Secrets
+.env.*
+*.key
+*.pem
+*.p12
+
+# Artifacts
+log/
+coverage/
+__pycache__/
+.cache/
+node_modules/
+vendor/
+dist/
+target/
+.worktrees/
+/tmp/oc/
